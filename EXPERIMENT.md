@@ -13,7 +13,7 @@ This document presents a comprehensive analysis of various CNN architectures and
 |------------|-------------|-------------------|--------------------|--------------------|--------------|----------------|-----------|-----------|
 | **18k Params** | 18,362 | 99.54 | 99.20 | 99.54 | 16 | 12.2 | Adam | None |
 | **12k Params** | 11,402 | 99.56 | 99.36 | 99.56 | 9 | 20.0 | Adam | ReduceLROnPlateau |
-| **8k Params** | 8,522 | 99.40 | 99.19 | 99.36 | 16 | 19.4 | Adam | ReduceLROnPlateau |
+| **8k Params** | 8,522 | 99.50 | 99.38 | 99.45 | 14 | 19.4 | AdamW | ReduceLROnPlateau |
 | **4k Params (Baseline)** | 4,874 | 99.14 | 98.57 | 99.08 | ❌ | 12.2 | Adam | None |
 | **4k + OneCycleLR** | 4,874 | 98.96 | 98.24 | 98.94 | ❌ | 12.8 | Adam | OneCycleLR (Could not find optimal LR range) |
 | **4k + ReduceLROnPlateau** | 4,874 | **99.41** | 98.90 | 99.34 | **17** | 17.5 | **AdamW** | **ReduceLROnPlateau** |
